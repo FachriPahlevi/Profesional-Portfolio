@@ -1,0 +1,32 @@
+# Fachri.dev
+
+Fachri.dev is the portfolio of Nurfachrial Isnan Pahlevi, a fullstack developer based in Surabaya, Indonesia.
+
+## Summary
+
+Fachri builds product systems for founders, small businesses, and freelance clients, including Next.js websites, Figma to Next.js conversions, booking platforms, CMS dashboards, internal tools, APIs, database schemas, automation workflows, AI integrations, and deployment-ready fullstack modules.
+
+## Core Skills
+
+- Next.js, React, TypeScript, Tailwind CSS
+- NestJS, Laravel, REST API architecture
+- Prisma, Supabase, PostgreSQL, MySQL
+- Docker, CI/CD, GitHub Actions
+- SEO, performance optimization, workflow mapping, ERP support
+- Webhook, Google Sheets, email automation, AI chatbot integration
+
+## Services
+
+- Figma to Next.js responsive website
+- React/Next.js bug fixing, speed optimization, SEO fixes
+- Fullstack product module development
+- Booking platform and dashboard development
+- CMS and operational workflow systems
+- Automation workflow and webhook integration
+- OpenAI API, website chatbot, and AI workflow integration
+- API, database, and deployment handoff
+
+## Contact
+
+Email: nurfachrialisnan@gmail.com
+Location: Surabaya, Jawa Timur, Indonesia
