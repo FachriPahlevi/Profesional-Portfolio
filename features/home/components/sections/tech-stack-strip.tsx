@@ -2,31 +2,31 @@
 
 import { motion } from "framer-motion";
 import { techStack } from "@/constants/site";
-import { fadeUp, stagger } from "../shared/motion";
-import { SkillIcon } from "../shared/skill-icon";
 
 export function TechStackStrip() {
   return (
-    <section className="ag-section-bg relative z-10 bg-[#fbfaf8] px-4 py-6 sm:px-8">
+    <div className="border-y border-border bg-surface/20 py-3 overflow-hidden flex [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
       <motion.div
-        variants={stagger}
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, margin: "-80px" }}
-        className="mx-auto flex max-w-[1440px] flex-wrap justify-center gap-1 border-y border-black/8 py-4 sm:gap-2"
+        className="flex shrink-0 gap-6 sm:gap-12 pr-6 sm:pr-12"
+        animate={{
+          x: [0, -1035], // Approximate width to loop smoothly, CSS handles the rest
+        }}
+        transition={{
+          duration: 40,
+          ease: "linear",
+          repeat: Infinity,
+        }}
+        style={{ display: "flex", width: "max-content" }}
       >
-        {techStack.map((tech) => (
-          <motion.span
-            key={tech.name}
-            variants={fadeUp}
-            whileHover={{ y: -3, color: "#202124" }}
-            className="inline-flex items-center gap-2 px-3 py-2 text-sm font-medium text-[#5f6368] transition-colors hover:text-[#202124] sm:px-4 sm:py-3"
-          >
-            <SkillIcon name={tech.icon} />
-            {tech.name}
-          </motion.span>
+        {/* Repeat the stack 3 times to ensure a smooth continuous loop */}
+        {[...techStack, ...techStack, ...techStack].map((tech, i) => (
+          <div key={`${tech.name}-${i}`} className="flex items-center gap-3 opacity-30 grayscale hover:grayscale-0 hover:opacity-100 transition-all">
+            <span className="text-base sm:text-lg font-semibold tracking-tight text-foreground whitespace-nowrap">
+              {tech.name}
+            </span>
+          </div>
         ))}
       </motion.div>
-    </section>
+    </div>
   );
 }

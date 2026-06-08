@@ -1,0 +1,366 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "expertise": "Keahlian",
+    "projects": "Proyek",
+    "experience": "Pengalaman",
+    "skills": "Skill",
+    "contact": "Kontak",
+    "downloadCV": "Unduh CV"
+  },
+  "hero": {
+    "badge": "Fullstack Development • SQL & Business Systems • Enterprise Integration",
+    "titlePrefix": "Fullstack Developer berfokus pada",
+    "titleHighlight": "Aplikasi Web",
+    "titleSuffix": "dan Sistem Bisnis",
+    "subtitle": "Saya membangun aplikasi web, dashboard, dan sistem bisnis terintegrasi. Berpengalaman dalam React/Next.js, TypeScript, Laravel, NestJS, SQL stored procedures & triggers, serta integrasi sistem untuk klien enterprise seperti PT Nestle dan PT Ultra Jaya.",
+    "viewProjects": "Lihat Proyek",
+    "connectLinkedIn": "LinkedIn"
+  },
+  "expertise": {
+    "tag": "Area Keahlian",
+    "title": "Kompetensi Profesional"
+  },
+  "highlights": {
+    "title": "Sorotan Karier",
+    "items": [
+      {
+        "title": "Fullstack Web Development",
+        "description": "2,5 tahun membangun aplikasi web production-grade — dari booking platform 40.000+ user hingga dashboard monitoring enterprise."
+      },
+      {
+        "title": "SQL & Database Business Logic",
+        "description": "Pengalaman langsung dengan stored procedures, triggers, transactional control, dan penanganan production issues di level database."
+      },
+      {
+        "title": "Enterprise Project Experience",
+        "description": "Mengerjakan proyek untuk klien seperti PT Nestle, PT Ultra Jaya, PT Semen Indonesia Group, dan Pengadilan Negeri."
+      },
+      {
+        "title": "Business System Exposure",
+        "description": "Terlibat dalam ERP migration, data validation, workflow pemetaan proses bisnis, dan integrasi sistem lintas departemen."
+      }
+    ]
+  },
+  "projects": {
+    "tag": "Karya Pilihan",
+    "title": "Studi Kasus Proyek",
+    "subtitle": "Beberapa aplikasi, dashboard, dan sistem yang saya bangun untuk menyelesaikan kebutuhan bisnis nyata melalui kode.",
+    "context": "Konteks",
+    "responsibilities": "Tanggung Jawab",
+    "impact": "Dampak",
+    "items": [
+      {
+        "title": "Kapal Santai — Boat Booking Platform",
+        "category": "Travel & Booking",
+        "context": "Bisnis travel membutuhkan platform digital untuk mengelola pemesanan trip, check-in tamu, voucher, dan workflow booking. Platform ini melayani 40.000+ pengguna terdaftar dengan 20–300 transaksi booking per hari.",
+        "responsibilities": [
+          "Membangun antarmuka booking yang responsif menggunakan Next.js dan TypeScript untuk modul booking, pembayaran, jadwal kapal, dan voucher redemption.",
+          "Mengintegrasikan modul frontend dengan REST API berbasis NestJS dan PostgreSQL, termasuk workflow refund dan validasi transaksi.",
+          "Mengoptimalkan performa dan konsistensi komponen menggunakan Lighthouse audit dan standar Core Web Vitals.",
+          "Bekerja dalam tim 8 orang (frontend, backend, desainer, PM, investor) dalam sprint release cycle selama 11 bulan."
+        ],
+        "impact": "Platform live melayani 40.000+ pengguna terdaftar dan 20–300 booking harian, mendukung operasional trip nyata di rute Komodo dan Labuan Bajo.",
+        "description": "Platform booking kapal wisata modern dengan manajemen jadwal, alur check-in, voucher, dan pengalaman pengguna yang responsif — melayani 40.000+ user.",
+        "role": "Fullstack Developer",
+        "year": "2025"
+      },
+      {
+        "title": "ERP Migration & Business Data Support",
+        "category": "ERP / Business System",
+        "context": "Mendukung migrasi ERP dan validasi data di berbagai modul bisnis seperti finance, purchasing, sales, inventory, dan accounting.",
+        "responsibilities": [
+          "Membantu proses mapping dan validasi data bisnis.",
+          "Memeriksa konsistensi data di berbagai modul ERP.",
+          "Mendukung transisi dari sistem lama ke workflow ERP yang baru.",
+          "Berkolaborasi dengan user bisnis, tim teknis, dan vendor ERP."
+        ],
+        "impact": "Membantu meningkatkan kesiapan data dan mendukung transisi proses bisnis selama migrasi ERP.",
+        "description": "Dukungan validasi data dan migrasi ERP pada modul finance, purchasing, sales, inventory, dan accounting.",
+        "role": "IT ERP Project Support"
+      },
+      {
+        "title": "Sales Promotion Monitoring Dashboard",
+        "category": "Admin Dashboard",
+        "context": "PT Semen Indonesia Group membutuhkan dashboard terpusat untuk memantau performa sales promotion, approval transaksi oleh 7 approver, dan data operasional dari 500+ transaksi harian secara near real-time.",
+        "responsibilities": [
+          "Membangun dashboard responsif dengan chart, data table, dan filter menggunakan React.js dan Chart.js.",
+          "Mengimplementasikan multi-level approval workflow untuk monitoring manajemen dengan 7 level approver.",
+          "Mengintegrasikan frontend dengan backend Laravel dan database MySQL untuk near real-time data display.",
+          "Menampilkan metrik bisnis utama melalui visualisasi interaktif untuk mendukung keputusan operasional."
+        ],
+        "impact": "Mengurangi proses pelaporan manual dan membantu manajemen PT Semen Indonesia Group memantau 500+ transaksi promosi harian dengan lebih cepat dan akurat.",
+        "description": "Dashboard monitoring sales promotion untuk PT Semen Indonesia Group — multi-level approval, near real-time analytics, 500+ transaksi/hari.",
+        "role": "Fullstack Developer",
+        "year": "2024–2025"
+      },
+      {
+        "title": "Nestle Production Monitoring — Alarm & Email Notification System",
+        "category": "Industrial Integration",
+        "year": "2026",
+        "context": "Tim operasional PT Nestle membutuhkan sistem otomatis untuk mendeteksi kondisi alarm mesin di lantai produksi dan mengirimkan notifikasi email secara real-time kepada tim terkait tanpa perlu pengecekan manual.",
+        "responsibilities": [
+          "Membangun integrasi antara alarm mesin produksi dengan sistem email notification menggunakan .NET dan SQL.",
+          "Mengembangkan stored procedures dan triggers untuk mendeteksi kondisi alarm dan mencatat riwayat event di database.",
+          "Mengimplementasikan SMTP email automation untuk alert real-time ke operator dan manajemen produksi.",
+          "Memastikan sistem berjalan andal sebagai background service dengan logging dan error handling yang robust."
+        ],
+        "impact": "Tim operasional dapat merespons kondisi mesin lebih cepat tanpa perlu monitoring manual — meningkatkan visibilitas lantai produksi secara real-time.",
+        "description": "Sistem integrasi alarm mesin produksi dengan notifikasi email otomatis menggunakan .NET dan SQL untuk operasional pabrik PT Nestle.",
+        "role": "Developer (PT Agatos Multi Solusi)"
+      },
+      {
+        "title": "Ultra Jaya — Internal Reporting System",
+        "category": "Business Intelligence",
+        "year": "2026",
+        "context": "PT Ultra Jaya Milk Industry membutuhkan sistem pelaporan internal berbasis web untuk mengkonsolidasikan data operasional dari berbagai sumber dan menyajikannya dalam format yang dapat diakses oleh tim manajemen.",
+        "responsibilities": [
+          "Membangun antarmuka reporting web yang menampilkan data operasional terkonsolidasi.",
+          "Mengintegrasikan sistem dengan database SQL dan stored procedures yang sudah ada di infrastruktur produksi.",
+          "Merancang tampilan laporan yang mudah dibaca oleh tim non-teknis di level manajemen.",
+          "Memastikan performa query dan akurasi data dalam environment produksi aktif."
+        ],
+        "impact": "Tim manajemen PT Ultra Jaya dapat mengakses laporan operasional secara mandiri tanpa harus menunggu proses pelaporan manual.",
+        "description": "Sistem pelaporan internal berbasis web untuk PT Ultra Jaya Milk Industry — konsolidasi data operasional dengan SQL dan interface yang ramah manajemen.",
+        "role": "Developer (PT Agatos Multi Solusi)"
+      },
+      {
+        "title": "Pengadilan Negeri Pelaihari — Sistem Antrean Digital",
+        "category": "Real-time System",
+        "context": "Pengadilan Negeri Pelaihari membutuhkan sistem digital untuk menggantikan proses antrean manual agar alur pelayanan publik lebih teratur, transparan, dan dapat dipantau secara real-time.",
+        "responsibilities": [
+          "Mengembangkan sistem antrean real-time dengan pembaruan langsung berbasis WebSocket menggunakan Laravel dan React.",
+          "Membangun dashboard tampilan antrean publik dan panel kontrol operator.",
+          "Mengintegrasikan backend untuk mengelola status, prioritas, dan riwayat antrean.",
+          "Memastikan komunikasi real-time berjalan stabil di beberapa client secara bersamaan."
+        ],
+        "impact": "Mengurangi kebingungan antrean dan meningkatkan transparansi layanan publik di Pengadilan Negeri Pelaihari melalui tracking antrean digital secara real-time.",
+        "description": "Sistem antrean digital real-time untuk Pengadilan Negeri Pelaihari — WebSocket, dashboard operator, dan antarmuka antrean publik.",
+        "role": "Fullstack Developer"
+      },
+      {
+        "title": "Company Website Redesign",
+        "category": "Company Profile",
+        "context": "Website perusahaan memiliki tampilan yang sudah usang, performa Core Web Vitals yang kurang optimal, dan belum efektif dalam mendukung pertumbuhan traffic organik.",
+        "responsibilities": [
+          "Mendesain ulang website dengan UI modern menggunakan Tailwind CSS.",
+          "Mengimplementasikan technical SEO dan optimasi page speed.",
+          "Menambahkan structured data untuk meningkatkan visibilitas pencarian.",
+          "Mengintegrasikan Strapi headless CMS untuk manajemen konten."
+        ],
+        "impact": "Meningkatkan performa Lighthouse dan membantu membangun kehadiran online perusahaan yang lebih profesional.",
+        "description": "Redesign website company profile yang berfokus pada UI modern, SEO, Core Web Vitals, dan pertumbuhan traffic organik.",
+        "role": "Fullstack Developer"
+      },
+      {
+        "title": "Email Alarm Notification System",
+        "category": "Internal Tool",
+        "context": "Tim operasional membutuhkan sistem notifikasi email otomatis ketika alarm atau kondisi tertentu terjadi, dengan antarmuka yang jelas untuk konfigurasi dan monitoring.",
+        "responsibilities": [
+          "Membangun antarmuka notifikasi alarm yang kompatibel dengan Windows.",
+          "Mengintegrasikan SMTP email untuk pengiriman alert otomatis.",
+          "Mengembangkan konfigurasi alert rules dan riwayat notifikasi.",
+          "Memastikan aplikasi berjalan andal di background sebagai Windows Service."
+        ],
+        "impact": "Membantu tim operasional menerima alert tepat waktu dan merespons issue sistem dengan lebih cepat.",
+        "description": "Aplikasi notifikasi alarm berbasis Windows untuk monitoring dan pengiriman alert email melalui SMTP.",
+        "role": "Frontend & Integration Developer"
+      },
+      {
+        "title": "Drone Rental Mobile Application",
+        "category": "Mobile App",
+        "context": "Perusahaan layanan pertanian membutuhkan aplikasi mobile agar pelanggan dapat melihat pilihan rental drone dan melakukan booking layanan dengan lebih mudah.",
+        "responsibilities": [
+          "Mengembangkan aplikasi mobile cross-platform menggunakan Flutter.",
+          "Membangun katalog layanan dan antarmuka booking.",
+          "Mengintegrasikan aplikasi mobile dengan backend REST API berbasis Laravel.",
+          "Berkolaborasi dengan tim backend untuk menyusun struktur data dan alur integrasi."
+        ],
+        "impact": "Menghasilkan prototype aplikasi booking yang fungsional dan dapat didemonstrasikan kepada calon pengguna atau stakeholder.",
+        "description": "Aplikasi mobile untuk rental drone dan pemesanan layanan pertanian.",
+        "role": "Fullstack Intern"
+      },
+      {
+        "title": "Developer Portfolio Website",
+        "category": "Personal Project",
+        "context": "Membutuhkan kehadiran online profesional yang mengkomunikasikan kemampuan teknis, pengalaman proyek nyata, dan mendukung peluang karier sebagai Fullstack Developer.",
+        "responsibilities": [
+          "Merancang dan membangun portfolio dark-theme premium dengan section yang terstruktur.",
+          "Mengimplementasikan layout responsif dan animasi halus menggunakan Framer Motion.",
+          "Mengoptimalkan SEO dengan metadata yang tepat dan Open Graph tags.",
+          "Mendeploy aplikasi Next.js siap produksi ke Vercel."
+        ],
+        "impact": "Membuat profil karier komprehensif yang menyajikan kemampuan teknis, pengalaman proyek, dan positioning profesional secara lebih jelas.",
+        "description": "Website portfolio pribadi yang berfokus pada performa, UI yang bersih, SEO, dan presentasi proyek.",
+        "role": "Frontend Developer"
+      }
+    ]
+  },
+  "experience": {
+    "tag": "Pengalaman Kerja",
+    "title": "Pengalaman Profesional",
+    "subtitle": "Pengalaman saya dalam fullstack development, integrasi backend, SQL workflow, dan sistem bisnis perusahaan.",
+    "overview": "Gambaran Umum",
+    "keyContributions": "Kontribusi Utama",
+    "businessImpact": "Dampak Bisnis"
+  },
+  "skills": {
+    "tag": "Skill Teknis",
+    "title": "Teknologi & Workflow",
+    "subtitle": "Ringkasan teknologi, tools, workflow, dan sistem yang saya gunakan dalam pengembangan aplikasi web dan sistem bisnis."
+  },
+  "process": {
+    "tag": "Workflow Pengembangan",
+    "title": "Cara Saya Mengembangkan Aplikasi",
+    "subtitle": "Pendekatan terstruktur yang saya gunakan untuk memahami kebutuhan, membangun antarmuka yang andal, dan menghasilkan aplikasi web yang mudah dipelihara."
+  },
+  "contact": {
+    "title": "Terbuka untuk Peluang Profesional",
+    "subtitle": "Terbuka untuk berdiskusi terkait peluang Fullstack Developer, kolaborasi teknis, dan koneksi profesional."
+  },
+  "expertiseItems": {
+    "items": [
+      {
+        "title": "Frontend Development",
+        "description": "Membangun antarmuka web yang responsif, rapi, mudah dipelihara, dan nyaman digunakan dengan React, Next.js, TypeScript, dan Tailwind CSS."
+      },
+      {
+        "title": "Backend Integration",
+        "description": "Mengintegrasikan frontend dengan REST API, autentikasi, alur data, dan sistem backend agar aplikasi berjalan stabil dan terstruktur."
+      },
+      {
+        "title": "SQL & Data Workflow",
+        "description": "Bekerja dengan SQL query, stored procedure, trigger, validasi data, dan business logic di level database."
+      },
+      {
+        "title": "Business Web Applications",
+        "description": "Mengembangkan dashboard, sistem booking, internal tools, dan aplikasi berbasis workflow untuk mendukung operasional bisnis."
+      },
+      {
+        "title": "ERP & Business Systems",
+        "description": "Mendukung migrasi ERP, validasi data, pemetaan proses bisnis, serta workflow sistem perusahaan."
+      },
+      {
+        "title": "Remote & On-site Collaboration",
+        "description": "Bekerja dalam lingkungan remote dan on-site melalui dokumentasi, Git workflow, task tracking, dan komunikasi terstruktur."
+      }
+    ]
+  },
+  "about": {
+    "tag": "Tentang Saya",
+    "p1": "Saya adalah Fullstack Developer dengan 2,5 tahun pengalaman membangun aplikasi web, dashboard, dan sistem bisnis. Pengalaman saya mencakup frontend development, backend integration, SQL stored procedures & triggers, REST API, serta pengerjaan proyek enterprise untuk klien seperti PT Nestle dan PT Ultra Jaya.",
+    "p2": "Saya peduli pada antarmuka yang rapi, kode yang maintainable, dan sistem yang stabil — termasuk pengalaman mengoptimasi codebase yang tidak terstruktur menjadi lebih readable, reusable, dan mudah di-maintain oleh tim.",
+    "cards": [
+      {
+        "title": "Struktur Kode yang Rapi",
+        "desc": "Berpengalaman memperbaiki codebase yang tidak maintainable menjadi lebih readable, reusable, dan konsisten — termasuk refactoring fat components dan standarisasi GitHub workflow."
+      },
+      {
+        "title": "Integrasi Sistem Enterprise",
+        "desc": "Menghubungkan frontend dengan API, database, dan sistem bisnis — termasuk integrasi sistem produksi industri untuk klien seperti PT Nestle dan PT Ultra Jaya."
+      },
+      {
+        "title": "Fokus pada Nilai Bisnis",
+        "desc": "Mengembangkan solusi yang tidak hanya berjalan secara teknis, tetapi juga mendukung kebutuhan operasional nyata di skala enterprise."
+      }
+    ]
+  },
+  "experienceItems": {
+    "items": [
+      {
+        "company": "PT Agatos Multi Solusi",
+        "role": "Fullstack Developer",
+        "type": "Pegawai Kontrak",
+        "location": "Surabaya, Jawa Timur",
+        "locationType": "On-site",
+        "period": "Jan 2026 – Sekarang",
+        "overview": "Mengerjakan sistem bisnis internal dengan fokus pada SQL workflow, business logic di level database, integrasi sistem, dan penanganan issue produksi untuk klien enterprise seperti PT Nestle dan PT Ultra Jaya.",
+        "contributions": [
+          "Membangun integrasi alarm mesin produksi dengan sistem notifikasi email otomatis menggunakan .NET dan SQL untuk PT Nestle — meningkatkan visibilitas lantai produksi secara real-time.",
+          "Mengembangkan sistem pelaporan internal berbasis web untuk PT Ultra Jaya Milk Industry — mengkonsolidasikan data operasional untuk kebutuhan manajemen.",
+          "Menulis dan memelihara 5+ stored procedures untuk transactional control, validasi data, dan business rules di berbagai modul produksi.",
+          "Mendesain struktur data dan alur workflow yang selaras dengan proses operasional nyata, termasuk validasi, kontrol transaksi, dan integritas data.",
+          "Mengoptimalkan performa query dan pemrosesan data untuk stabilitas sistem di bawah beban operasional tinggi.",
+          "Menangani production issues dari root cause analysis hingga implementasi fix yang berkelanjutan."
+        ],
+        "impact": "Mendukung stabilitas operasional untuk klien enterprise melalui reliable data workflows, improved data integrity, dan integrasi sistem yang mengurangi proses manual.",
+        "tags": [
+          "SQL",
+          "Stored Procedures",
+          ".NET",
+          "Triggers",
+          "Business Systems",
+          "Enterprise Integration"
+        ]
+      },
+      {
+        "company": "PT Guide Santai Service",
+        "role": "Fullstack Developer",
+        "type": "Pegawai Kontrak",
+        "location": "Yogyakarta",
+        "locationType": "Remote",
+        "period": "Agu 2025 – Sekarang",
+        "overview": "Membangun dan memelihara frontend platform booking kapal wisata (Kapal Santai) yang melayani 40.000+ pengguna terdaftar dengan 20–300 transaksi harian di rute Komodo dan Labuan Bajo.",
+        "contributions": [
+          "Mengembangkan antarmuka booking, pembayaran, jadwal kapal, voucher redemption, dan guest check-in menggunakan Next.js, TypeScript, dan Tailwind CSS.",
+          "Mengintegrasikan modul frontend dengan REST API berbasis NestJS dan PostgreSQL termasuk refund dan validation workflows.",
+          "Mengoptimalkan performa komponen dan konsistensi UI menggunakan Lighthouse audit sesuai standar product team.",
+          "Bekerja dalam tim 8 orang lintas fungsi (frontend, backend, desainer, PM, investor) dalam sprint release cycle selama 11 bulan."
+        ],
+        "impact": "Platform live melayani 40.000+ pengguna terdaftar dan mendukung operasional booking nyata di destinasi wisata Komodo dan Labuan Bajo.",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "NestJS",
+          "PostgreSQL",
+          "REST API"
+        ]
+      },
+      {
+        "company": "Blimbing Digital",
+        "role": "Fullstack Developer",
+        "type": "Purna Waktu",
+        "location": "Surabaya, Indonesia",
+        "locationType": "On-site",
+        "period": "Feb 2024 – Okt 2025",
+        "overview": "Mengembangkan website profil perusahaan, sistem manajemen sekolah, dan portal rekrutmen dengan fokus pada UI/UX dan SEO.",
+        "contributions": [
+          "Mengembangkan website profil perusahaan dan sistem manajemen sekolah",
+          "Membangun portal rekrutmen dengan alur pelacakan lamaran",
+          "Mengimplementasikan strategi SEO dan optimasi Core Web Vitals",
+          "Mengintegrasikan payment gateway Midtrans untuk klien e-commerce"
+        ],
+        "impact": "Menyelesaikan 8+ proyek klien dengan peningkatan terukur pada performa dan traffic organik.",
+        "tags": [
+          "Laravel",
+          "React",
+          "MySQL",
+          "Strapi",
+          "SEO"
+        ]
+      },
+      {
+        "company": "ERP Migration Project",
+        "role": "IT ERP Project Support",
+        "type": "Pegawai Kontrak",
+        "location": "Indonesia",
+        "locationType": "Remote",
+        "period": "2024",
+        "overview": "Membantu migrasi ERP enterprise dengan memvalidasi data, memetakan modul bisnis, dan mendokumentasikan alur kerja.",
+        "contributions": [
+          "Mendukung migrasi data ERP lintas modul keuangan, pembelian, penjualan, dan inventaris",
+          "Melakukan validasi data dan pemetaan antara sistem ERP lama dan baru",
+          "Mendokumentasikan alur proses bisnis untuk handover sistem"
+        ],
+        "impact": "Memastikan migrasi ERP berjalan lancar dengan data yang tervalidasi di berbagai modul bisnis utama.",
+        "tags": [
+          "Odoo",
+          "Adempiere",
+          "SQL",
+          "Data Mapping"
+        ]
+      }
+    ]
+  }
+}

@@ -1,42 +1,60 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TbArrowUpRight } from "react-icons/tb";
+import { TbMail, TbBrandLinkedin, TbBrandGithub, TbBrandWhatsapp, TbDownload } from "react-icons/tb";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 import { site } from "@/constants/site";
-import { useTranslation } from "@/i18n/use-translation";
-import { fadeUp } from "../shared/motion";
-
-const MotionCard = motion.create(Card);
 
 export function CtaSection() {
-  const { t } = useTranslation();
-
   return (
-    <section className="ag-section-bg relative z-10 bg-[#fbfaf8] px-4 py-20 sm:px-8 sm:py-24">
-      <MotionCard
-        variants={fadeUp}
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, margin: "-120px" }}
-        className="mx-auto max-w-[1440px] p-6 text-center shadow-[0_24px_90px_rgba(60,64,67,0.08)] sm:p-12 lg:p-16"
-      >
-        <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#4285f4]">{t("cta.eyebrow")}</p>
-        <h2 className="mx-auto mt-5 max-w-5xl text-[clamp(2.65rem,8vw,8rem)] font-medium leading-[0.96] text-[#202124] sm:leading-[0.92]">{t("cta.title")}</h2>
-        <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <Button asChild>
-            <a href={`mailto:${site.email}`}>
-              {t("cta.primary")}
-              <TbArrowUpRight aria-hidden="true" />
-            </a>
-          </Button>
-          <Button asChild variant="secondary">
-            <a href="#projects">{t("cta.secondary")}</a>
-          </Button>
-        </div>
-        <p className="mt-6 break-all text-sm font-medium text-[#5f6368]">{site.email}</p>
-      </MotionCard>
+    <section id="contact" className="scroll-mt-24 relative py-32 overflow-hidden">
+      {/* Decorative Background */}
+      <div className="absolute inset-0 bg-accent/5" />
+      <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[800px] h-[400px] bg-accent/10 blur-[100px] rounded-full pointer-events-none" />
+      
+      <div className="relative mx-auto max-w-4xl px-6 lg:px-12 text-center">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+        >
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground mb-6 text-balance">
+            Open to Professional Opportunities
+          </h2>
+          <p className="text-xl text-muted mb-12 max-w-2xl mx-auto">
+            Open for full-time, remote, contract, and project-based IT Developer opportunities.
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Button asChild size="lg" className="rounded-full px-8 shadow-[0_0_20px_rgba(56,189,248,0.3)]">
+              <a href={`mailto:${site.email}`}>
+                <TbMail className="mr-2 h-5 w-5" /> Email Me
+              </a>
+            </Button>
+            <Button asChild variant="secondary" size="lg" className="rounded-full px-8">
+              <a href={site.linkedin} target="_blank" rel="noreferrer">
+                <TbBrandLinkedin className="mr-2 h-5 w-5" /> LinkedIn
+              </a>
+            </Button>
+            <Button asChild variant="secondary" size="lg" className="rounded-full px-8">
+              <a href={site.github} target="_blank" rel="noreferrer">
+                <TbBrandGithub className="mr-2 h-5 w-5" /> GitHub
+              </a>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="rounded-full px-8 border-emerald-500/30 hover:bg-emerald-500/10 hover:text-emerald-500">
+              <a href={site.whatsapp} target="_blank" rel="noreferrer">
+                <TbBrandWhatsapp className="mr-2 h-5 w-5" /> WhatsApp
+              </a>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="rounded-full px-8 bg-background/30 hover:bg-surface-hover hover:-translate-y-1 transition-all duration-300 text-muted-secondary border-border">
+              <a href="/Fachri-CV.pdf" target="_blank" rel="noreferrer">
+                <TbDownload className="mr-2 h-5 w-5" /> Download CV
+              </a>
+            </Button>
+          </div>
+        </motion.div>
+      </div>
     </section>
   );
 }

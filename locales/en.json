@@ -1,0 +1,366 @@
+{
+  "nav": {
+    "home": "Home",
+    "expertise": "Expertise",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "downloadCV": "Download CV"
+  },
+  "hero": {
+    "badge": "Fullstack Development • SQL & Business Systems • Enterprise Integration",
+    "titlePrefix": "Fullstack Developer focused on",
+    "titleHighlight": "Web Applications",
+    "titleSuffix": "and Business Systems",
+    "subtitle": "I build web applications, dashboards, and integrated business systems using React/Next.js, TypeScript, Laravel, NestJS, SQL stored procedures & triggers — with enterprise client experience including PT Nestle and PT Ultra Jaya.",
+    "viewProjects": "View Projects",
+    "connectLinkedIn": "LinkedIn"
+  },
+  "expertise": {
+    "tag": "Areas of Expertise",
+    "title": "Professional Competencies"
+  },
+  "highlights": {
+    "title": "Career Highlights",
+    "items": [
+      {
+        "title": "Fullstack Web Development",
+        "description": "2.5 years building production-grade web applications — from a 40,000+ user booking platform to enterprise monitoring dashboards."
+      },
+      {
+        "title": "SQL & Database Business Logic",
+        "description": "Hands-on experience with stored procedures, triggers, transactional control, and production issue resolution at the database level."
+      },
+      {
+        "title": "Enterprise Project Experience",
+        "description": "Delivered projects for clients including PT Nestle, PT Ultra Jaya, PT Semen Indonesia Group, and a government court system."
+      },
+      {
+        "title": "Business System Exposure",
+        "description": "Involved in ERP migration, data validation, business process mapping, and cross-department system integration."
+      }
+    ]
+  },
+  "projects": {
+    "tag": "Selected Work",
+    "title": "Featured Case Studies",
+    "subtitle": "A selection of applications, dashboards, and systems I’ve built to solve real business needs through code.",
+    "context": "Context",
+    "responsibilities": "Responsibilities",
+    "impact": "Impact",
+    "items": [
+      {
+        "title": "Kapal Santai — Boat Booking Platform",
+        "category": "Travel & Booking",
+        "context": "A travel business needed a digital platform to manage trip bookings, guest check-ins, vouchers, and booking workflows. The platform serves 40,000+ registered users with 20–300 daily booking transactions.",
+        "responsibilities": [
+          "Built responsive booking interfaces using Next.js and TypeScript for booking, payment, ship schedule, and voucher redemption modules.",
+          "Integrated frontend with NestJS/PostgreSQL REST APIs including refund and transaction validation workflows.",
+          "Optimized component performance and consistency using Lighthouse audits and Core Web Vitals standards.",
+          "Worked in an 8-person cross-functional team (frontend, backend, design, PM, investor) across 11-month sprint cycles."
+        ],
+        "impact": "Live platform serving 40,000+ registered users and 20–300 daily bookings, supporting real trip operations on Komodo and Labuan Bajo routes.",
+        "description": "Modern boat travel booking platform with schedule management, check-in flows, voucher system, and responsive UX — serving 40,000+ users.",
+        "role": "Fullstack Developer",
+        "year": "2025"
+      },
+      {
+        "title": "ERP Migration & Business Data Support",
+        "category": "ERP / Business System",
+        "context": "Supported ERP migration and data validation across business modules such as finance, purchasing, sales, inventory, and accounting.",
+        "responsibilities": [
+          "Assisted business data mapping and validation processes.",
+          "Checked data consistency across ERP modules.",
+          "Supported the transition from legacy systems into new ERP workflows.",
+          "Collaborated with business users, technical teams, and ERP vendors."
+        ],
+        "impact": "Helped improve data readiness and supported business process transition during ERP migration.",
+        "description": "ERP data validation and migration support across finance, purchasing, sales, inventory, and accounting modules.",
+        "role": "IT ERP Project Support"
+      },
+      {
+        "title": "Sales Promotion Monitoring Dashboard",
+        "category": "Admin Dashboard",
+        "context": "PT Semen Indonesia Group needed a centralized dashboard to monitor sales promotion performance, manage approvals across 7 approval levels, and track 500+ daily transactions in near real-time.",
+        "responsibilities": [
+          "Built a responsive dashboard with charts, data tables, and filters using React.js and Chart.js.",
+          "Implemented multi-level approval workflows for management monitoring with 7 approver levels.",
+          "Integrated frontend with Laravel backend and MySQL database for near real-time data display.",
+          "Delivered key business metrics through interactive visualizations to support operational decisions."
+        ],
+        "impact": "Eliminated manual reporting processes and helped PT Semen Indonesia Group management monitor 500+ daily promotional transactions faster and more accurately.",
+        "description": "Sales promotion monitoring dashboard for PT Semen Indonesia Group — multi-level approvals, near real-time analytics, 500+ transactions/day.",
+        "role": "Fullstack Developer",
+        "year": "2024–2025"
+      },
+      {
+        "title": "Nestle Production Monitoring — Alarm & Email Notification System",
+        "category": "Industrial Integration",
+        "year": "2026",
+        "context": "PT Nestle's operations team needed an automated system to detect machine alarm conditions on the production floor and deliver real-time email notifications to relevant teams — eliminating manual monitoring.",
+        "responsibilities": [
+          "Built integration between production machine alarms and email notification system using .NET and SQL.",
+          "Developed stored procedures and triggers to detect alarm conditions and log event history in the database.",
+          "Implemented SMTP email automation for real-time alerts to production operators and management.",
+          "Ensured reliable background service operation with robust logging and error handling."
+        ],
+        "impact": "Operations team can respond to machine conditions faster without manual floor monitoring — enabling real-time production floor visibility.",
+        "description": "Production machine alarm integration with automated email notification system using .NET and SQL for PT Nestle factory operations.",
+        "role": "Developer (PT Agatos Multi Solusi)"
+      },
+      {
+        "title": "Ultra Jaya — Internal Reporting System",
+        "category": "Business Intelligence",
+        "year": "2026",
+        "context": "PT Ultra Jaya Milk Industry needed a web-based internal reporting system to consolidate operational data from multiple sources and present it in an accessible format for management teams.",
+        "responsibilities": [
+          "Built a web reporting interface displaying consolidated operational data.",
+          "Integrated the system with existing SQL databases and stored procedures in the production infrastructure.",
+          "Designed report views readable by non-technical management staff.",
+          "Ensured query performance and data accuracy in an active production environment."
+        ],
+        "impact": "PT Ultra Jaya management team can independently access operational reports without waiting for manual reporting processes.",
+        "description": "Web-based internal reporting system for PT Ultra Jaya Milk Industry — operational data consolidation with SQL and management-friendly interface.",
+        "role": "Developer (PT Agatos Multi Solusi)"
+      },
+      {
+        "title": "Pelaihari District Court — Digital Queue System",
+        "category": "Real-time System",
+        "context": "Pelaihari District Court needed a digital system to replace manual queue processes, improving public service flow with real-time visibility and transparency.",
+        "responsibilities": [
+          "Developed a real-time queue system with live WebSocket updates using Laravel and React.",
+          "Built a public queue display and operator control panel dashboard.",
+          "Integrated backend to manage queue status, priority, and history.",
+          "Ensured stable real-time communication across multiple simultaneous clients."
+        ],
+        "impact": "Reduced queue confusion and improved public service transparency at Pelaihari District Court through real-time digital queue tracking.",
+        "description": "Real-time digital queue system for Pelaihari District Court — WebSocket updates, operator dashboard, and public queue display.",
+        "role": "Fullstack Developer"
+      },
+      {
+        "title": "Company Website Redesign",
+        "category": "Company Profile",
+        "context": "An existing company website had an outdated interface, poor Core Web Vitals performance, and limited effectiveness in supporting organic traffic growth.",
+        "responsibilities": [
+          "Redesigned the website with a modern UI using Tailwind CSS.",
+          "Implemented technical SEO and page speed optimization.",
+          "Added structured data to improve search visibility.",
+          "Integrated Strapi headless CMS for content management."
+        ],
+        "impact": "Improved Lighthouse performance and helped establish a more professional online presence.",
+        "description": "A company profile website redesign focused on modern UI, SEO, Core Web Vitals, and organic traffic growth.",
+        "role": "Fullstack Developer"
+      },
+      {
+        "title": "Email Alarm Notification System",
+        "category": "Internal Tool",
+        "context": "An operations team needed an automated email notification system when alarms or specific conditions occurred, with a clear interface for configuration and monitoring.",
+        "responsibilities": [
+          "Built a Windows-compatible alarm notification interface.",
+          "Integrated SMTP email for automated alert delivery.",
+          "Developed configurable alert rules and notification history tracking.",
+          "Ensured reliable background execution as a Windows Service."
+        ],
+        "impact": "Helped the operations team receive timely alerts and respond to system issues faster.",
+        "description": "A Windows-based alarm notification application for monitoring and sending SMTP email alerts.",
+        "role": "Frontend & Integration Developer"
+      },
+      {
+        "title": "Drone Rental Mobile Application",
+        "category": "Mobile App",
+        "context": "An agriculture service company needed a mobile application for customers to browse drone rental options and book services more easily.",
+        "responsibilities": [
+          "Developed a cross-platform mobile application using Flutter.",
+          "Built service catalog and booking flow interfaces.",
+          "Integrated the mobile application with a Laravel-based REST API backend.",
+          "Collaborated with the backend team to structure data models and integration flows."
+        ],
+        "impact": "Delivered a functional booking app prototype that could be demonstrated to potential users or stakeholders.",
+        "description": "A mobile application for drone rental and agriculture-related service booking.",
+        "role": "Fullstack Intern"
+      },
+      {
+        "title": "Developer Portfolio Website",
+        "category": "Personal Project",
+        "context": "Needed a professional online presence that clearly communicates technical capabilities, real project experience, and career positioning as a Fullstack Developer.",
+        "responsibilities": [
+          "Designed and built a premium dark-theme portfolio with structured sections.",
+          "Implemented responsive layouts and smooth Framer Motion animations.",
+          "Optimized SEO with proper metadata and Open Graph tags.",
+          "Deployed a production-ready Next.js application to Vercel."
+        ],
+        "impact": "Created a comprehensive career profile that presents technical capabilities, project experience, and professional positioning more clearly.",
+        "description": "A personal portfolio website focused on performance, clean UI, SEO, and project presentation.",
+        "role": "Frontend Developer"
+      }
+    ]
+  },
+  "experience": {
+    "tag": "Work Experience",
+    "title": "Professional Experience",
+    "subtitle": "My experience across fullstack development, backend integration, SQL workflows, and business systems.",
+    "overview": "Overview",
+    "keyContributions": "Key Contributions",
+    "businessImpact": "Business Impact"
+  },
+  "skills": {
+    "tag": "Technical Skills",
+    "title": "Technologies & Workflow",
+    "subtitle": "A structured overview of the technologies, tools, workflows, and systems I use to build web applications and business systems."
+  },
+  "process": {
+    "tag": "Development Workflow",
+    "title": "How I Approach Development",
+    "subtitle": "A structured approach I use to understand requirements, build reliable interfaces, and deliver maintainable web applications."
+  },
+  "contact": {
+    "title": "Open to Professional Opportunities",
+    "subtitle": "Open to discussing Fullstack Developer opportunities, technical collaboration, and professional connections."
+  },
+  "expertiseItems": {
+    "items": [
+      {
+        "title": "Frontend Development",
+        "description": "Building responsive, clean, maintainable, and accessible web interfaces with React, Next.js, TypeScript, and Tailwind CSS."
+      },
+      {
+        "title": "Backend Integration",
+        "description": "Integrating frontend applications with REST APIs, authentication flows, data handling, and backend systems."
+      },
+      {
+        "title": "SQL & Data Workflow",
+        "description": "Working with SQL queries, stored procedures, triggers, data validation, and database-level business logic."
+      },
+      {
+        "title": "Business Web Applications",
+        "description": "Developing dashboards, booking systems, internal tools, and workflow-based applications for business operations."
+      },
+      {
+        "title": "ERP & Business Systems",
+        "description": "Supporting ERP migration, data validation, business process mapping, and enterprise system workflows."
+      },
+      {
+        "title": "Remote & On-site Collaboration",
+        "description": "Working across remote and on-site environments through documentation, Git workflow, task tracking, and structured communication."
+      }
+    ]
+  },
+  "about": {
+    "tag": "About Me",
+    "p1": "I'm a Fullstack Developer with 2.5 years of experience building web applications, dashboards, and business systems. My background covers frontend development, backend integration, SQL stored procedures & triggers, REST API, and enterprise project delivery for clients including PT Nestle and PT Ultra Jaya.",
+    "p2": "I care about clean interfaces, maintainable code, and stable systems — including hands-on experience refactoring unstructured codebases into more readable, reusable, and team-friendly solutions.",
+    "cards": [
+      {
+        "title": "Clean Code Structure",
+        "desc": "Experienced in refactoring unmaintainable codebases into readable, reusable, and consistent code — including fat component decomposition and GitHub workflow standardization."
+      },
+      {
+        "title": "Enterprise System Integration",
+        "desc": "Connecting frontend with APIs, databases, and business systems — including industrial production system integration for clients like PT Nestle and PT Ultra Jaya."
+      },
+      {
+        "title": "Business-Oriented Solutions",
+        "desc": "Building solutions that not only work technically, but genuinely support real operational needs at enterprise scale."
+      }
+    ]
+  },
+  "experienceItems": {
+    "items": [
+      {
+        "company": "PT Agatos Multi Solusi",
+        "role": "Fullstack Developer",
+        "type": "Contract",
+        "location": "Surabaya, East Java",
+        "locationType": "On-site",
+        "period": "Jan 2026 – Present",
+        "overview": "Working on internal business systems focusing on SQL workflows, database-level business logic, system integration, and production issue handling for enterprise clients like PT Nestle and PT Ultra Jaya.",
+        "contributions": [
+          "Built integration between production machine alarms and automated email notification system using .NET and SQL for PT Nestle — improving real-time floor visibility.",
+          "Developed a web-based internal reporting system for PT Ultra Jaya Milk Industry — consolidating operational data for management.",
+          "Wrote and maintained 5+ stored procedures for transactional control, data validation, and business rules across production modules.",
+          "Designed data structures and workflows aligned with real operational processes, including validation, transaction control, and data integrity.",
+          "Optimized query performance and data processing for system stability under high operational load.",
+          "Handled production issues from root cause analysis to sustainable fixes."
+        ],
+        "impact": "Supported operational stability for enterprise clients through reliable data workflows, improved data integrity, and system integration that reduced manual processes.",
+        "tags": [
+          "SQL",
+          "Stored Procedures",
+          ".NET",
+          "Triggers",
+          "Business Systems",
+          "Enterprise Integration"
+        ]
+      },
+      {
+        "company": "PT Guide Santai Service",
+        "role": "Fullstack Developer",
+        "type": "Contract",
+        "location": "Yogyakarta",
+        "locationType": "Remote",
+        "period": "Aug 2025 – Present",
+        "overview": "Building and maintaining the frontend of a boat travel booking platform serving 40,000+ registered users with 20–300 daily transactions on Komodo and Labuan Bajo routes.",
+        "contributions": [
+          "Developed booking interfaces, payments, boat schedules, voucher redemptions, and guest check-ins using Next.js, TypeScript, and Tailwind CSS.",
+          "Integrated frontend modules with NestJS-based REST APIs and PostgreSQL including refund and validation workflows.",
+          "Optimized component performance and UI consistency using Lighthouse audits according to product team standards.",
+          "Worked in an 8-person cross-functional team (frontend, backend, designer, PM, investor) in an 11-month sprint release cycle."
+        ],
+        "impact": "Live platform serving 40,000+ registered users and supporting real booking operations in Komodo and Labuan Bajo tourist destinations.",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "NestJS",
+          "PostgreSQL",
+          "REST API"
+        ]
+      },
+      {
+        "company": "Blimbing Digital",
+        "role": "Fullstack Developer",
+        "type": "Full-time",
+        "location": "Surabaya, Indonesia",
+        "locationType": "On-site",
+        "period": "Feb 2024 – Oct 2025",
+        "overview": "Developed company profile websites, school management systems, and recruitment portals with focus on UI/UX and SEO.",
+        "contributions": [
+          "Developed company profile websites and school management systems",
+          "Built recruitment portals with application tracking workflows",
+          "Implemented SEO strategies and Core Web Vitals optimization",
+          "Integrated Midtrans payment gateway for e-commerce clients"
+        ],
+        "impact": "Delivered 8+ client projects with measurable improvements in performance and organic traffic.",
+        "tags": [
+          "Laravel",
+          "React",
+          "MySQL",
+          "Strapi",
+          "SEO"
+        ]
+      },
+      {
+        "company": "ERP Migration Project",
+        "role": "IT ERP Project Support",
+        "type": "Contract",
+        "location": "Indonesia",
+        "locationType": "Remote",
+        "period": "2024",
+        "overview": "Assisted in an enterprise ERP migration by validating data, mapping business modules, and documenting workflows.",
+        "contributions": [
+          "Supported ERP data migration across finance, purchasing, sales, and inventory modules",
+          "Performed data validation and mapping between legacy and new ERP systems",
+          "Documented business process flows for system handover"
+        ],
+        "impact": "Ensured smooth ERP migration with validated data across core business modules.",
+        "tags": [
+          "Odoo",
+          "Adempiere",
+          "SQL",
+          "Data Mapping"
+        ]
+      }
+    ]
+  }
+}

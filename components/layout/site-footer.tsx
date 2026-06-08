@@ -1,16 +1,35 @@
-"use client";
-
 import { site } from "@/constants/site";
-import { useTranslation } from "@/i18n/use-translation";
 
 export function SiteFooter() {
-  const { t } = useTranslation();
+  const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative z-10 bg-[#fbfaf8] px-4 pb-8 pt-14 sm:px-8">
-      <div className="mx-auto flex max-w-[1440px] flex-col gap-4 border-t border-black/8 pt-8 text-sm text-[#5f6368] sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-semibold text-[#202124]">{site.brand}</p>
-        <p>{t("footer.tagline")}</p>
+    <footer className="border-t border-border bg-background py-12 text-center text-sm text-muted">
+      <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
+        <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
+          <div className="flex items-center gap-2">
+            <span className="flex h-8 w-8 items-center justify-center rounded-md bg-surface border border-border text-foreground font-bold">
+              {site.brand.charAt(0)}
+            </span>
+            <span className="font-medium text-foreground">{site.brand}</span>
+          </div>
+          
+          <p>
+            &copy; {currentYear} {site.owner}. All rights reserved.
+          </p>
+          
+          <div className="flex gap-4">
+            <a href={site.linkedin} target="_blank" rel="noreferrer" className="hover:text-foreground transition-colors">
+              LinkedIn
+            </a>
+            <a href={site.github} target="_blank" rel="noreferrer" className="hover:text-foreground transition-colors">
+              GitHub
+            </a>
+            <a href={`mailto:${site.email}`} className="hover:text-foreground transition-colors">
+              Email
+            </a>
+          </div>
+        </div>
       </div>
     </footer>
   );

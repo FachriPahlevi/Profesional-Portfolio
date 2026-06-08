@@ -1,32 +1,35 @@
 import type { Metadata } from "next";
+import { Inter } from 'next/font/google';
 import { site } from "@/constants/site";
-import { AppPreferencesProvider } from "@/i18n/use-translation";
+
+const inter = Inter({ 
+  subsets: ['latin'], 
+  weight: ['400', '500', '600', '700', '800', '900'], 
+  variable: '--font-inter', 
+  display: 'swap' 
+});
+import { ThemeProvider } from "@/components/theme-provider";
+import { LanguageProvider } from "@/context/language-context";
 import "./globals.css";
+
+// TODO: Add /public/og-image.png — recommended size 1200x630px
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Fachri | Fullstack Developer for Booking, CMS & Dashboard Systems",
-    template: "%s | Fachri",
+    default: "Fachri — Fullstack Developer Portfolio",
+    template: "%s | Fachri — Fullstack Developer Portfolio",
   },
-  description:
-    "Fullstack developer building booking platforms, CMS dashboards, APIs, and maintainable product workflows with Next.js, NestJS, Prisma, and Supabase.",
+  description: "Professional profile and portfolio of Fachri, a Fullstack Developer focused on web applications, dashboards, backend integration, SQL workflows, REST API, and business systems.",
   keywords: [
-    "Fullstack Developer Indonesia",
+    "Fullstack Developer",
+    "IT Developer",
+    "Frontend Engineer",
+    "React Developer",
     "Next.js Developer",
-    "NestJS Developer",
-    "Supabase Developer",
-    "Portfolio CMS",
-    "Figma to Next.js",
-    "React Bug Fixing",
-    "Next.js Performance Optimization",
-    "AI Chatbot Integration",
-    "n8n Automation",
-    "Booking Platform Developer",
+    "Laravel Developer",
     "Dashboard Developer",
-    "Admin Dashboard Developer",
-    "Vercel Deployment",
-    "Surabaya Fullstack Developer",
+    "Business Systems",
   ],
   authors: [{ name: site.owner, url: site.url }],
   creator: site.owner,
@@ -37,28 +40,20 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: site.url,
-    title: "Fachri | Fullstack Product Systems Developer",
-    description:
-      "I build Next.js websites, fullstack dashboards, booking apps, automation workflows, AI integrations, APIs, database schemas, and deployment-ready systems.",
-    siteName: "Fachri.dev",
+    title: "Fachri — Fullstack Developer Portfolio",
+    description: "Professional profile and portfolio of Fachri, a Fullstack Developer focused on web applications, dashboards, backend integration, SQL workflows, REST API, and business systems.",
+    siteName: site.brand,
     locale: "en_US",
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Fachri - Fullstack Developer' }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fachri | Fullstack Product Systems Developer",
-    description:
-      "Next.js, React, NestJS, Supabase, Prisma, automation, AI integrations, deployment, SEO, and product workflows for client-ready builds.",
+    title: "Fachri — Fullstack Developer Portfolio",
+    description: "Professional profile and portfolio of Fachri, a Fullstack Developer focused on web applications, dashboards, backend integration, SQL workflows, REST API, and business systems.",
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
   },
 };
 
@@ -76,36 +71,7 @@ const structuredData = {
     addressRegion: "Jawa Timur",
     addressCountry: "ID",
   },
-  knowsAbout: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "NestJS",
-    "Prisma",
-    "Supabase",
-    "PostgreSQL",
-    "Docker",
-    "SEO",
-    "Figma to Next.js",
-    "React bug fixing",
-    "Performance optimization",
-    "Vercel deployment",
-    "Automation workflows",
-    "OpenAI API integration",
-    "Booking platforms",
-    "CMS dashboards",
-  ],
-  makesOffer: [
-    {
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: "Fullstack product system development",
-        description:
-          "Client-ready Next.js websites, booking platforms, CMS dashboards, APIs, automation workflows, AI integrations, database schemas, and deployment handoff.",
-      },
-    },
-  ],
+  sameAs: [site.linkedin, site.github],
 };
 
 export default function RootLayout({
@@ -114,13 +80,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">
+    <html lang="en" className={`scroll-smooth ${inter.variable}`} suppressHydrationWarning>
+      <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-        <AppPreferencesProvider>{children}</AppPreferencesProvider>
+      </head>
+      <body className="min-h-screen bg-background text-foreground antialiased selection:bg-accent selection:text-accent-foreground relative">
+        <LanguageProvider>
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="dark"
+            enableSystem
+            disableTransitionOnChange
+          >
+
+            {children}
+            
+            {/* Global Bottom Screen Blur (Modern SaaS Aesthetic) */}
+            <div className="pointer-events-none fixed bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-background to-transparent z-30 backdrop-blur-[1px] [mask-image:linear-gradient(to_top,black_20%,transparent)]" />
+          </ThemeProvider>
+        </LanguageProvider>
       </body>
     </html>
   );
